@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 164｜Ink-wash Architectural Miniature: turns the core of a photo into a new-Chinese digital ink-wash architectural concept landscape — Chinese landscape-painting whitespace, mist and pale ink merged with fine architect's line drawing, structural lines, grids and contour lines — staged as a small narrative diorama of mountains, platforms, pavilions, figures or objects with a light tilt-shift depth of field, painted in pale ink, grey-blue and ink black with a few touches of orange-red on a roof, figure or path, set in very large whitespace with a few quiet words. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-164 or asks for ink-wash architecture, Chinese landscape concept art or architectural sketch diorama from a photo.",
-  "short_description": "水墨建筑微景志：把照片化成一幅融了建筑线稿的淡墨山水微缩景，只点一点橙色",
+  "short_description": "淡墨浮山·建筑制图线描·造园手卷：把照片化成一幅融了建筑线稿的淡墨山水微缩景，只点一点橙色",
   "zh-CN": {
-    "name": "水墨建筑微景志",
+    "name": "淡墨浮山·建筑制图线描·造园手卷",
+    "old_name": "水墨建筑微景志",
+    "open": "微凉的淡墨在纸上轻轻洇开，细笔顺着直尺拉出网格，随手拍的景就缩进了一座山水台。",
+    "points": [
+      {
+        "title": "把满湖夕阳借来染淡墨",
+        "text": "湖上天鹅那张，左侧印着一句英文，意思是金色静谧、无垠天际。原片里满湖的橘红波光，被借去染了圆日和亭顶。淡墨里点上这点暖橙，黄昏就还在，右侧的山亭也接住了黑天鹅。",
+        "sample": "sample-10.png"
+      },
+      {
+        "title": "制图线带出山坡落差",
+        "text": "银色跑车那张，笔直的制图细线横穿过车轮底下，台下弯弯的等高线斜着铺向雾里。你的视线会先停在银灰车身上，再顺着等高线滑到山脚的小亭。",
+        "sample": "sample-05.png"
+      }
+    ],
+    "trick": "先把主体缩成偏心或悬置的一小块，把四周都交给云雾和空白。结构线和等高线有了余地，画面才像微缩造景。",
+    "trick_prompt": "淡墨山水结合建筑制图线描，主体缩小偏心悬置，四周云雾留白；穿插结构线与等高线，灰蓝淡墨为主，局部暖橙点缀。",
+    "when": "背景杂但主体清楚的街拍或风景照：路边的车、湖面的游禽，或者雪山下的便利店。",
     "tagline": "把照片化成一幅淡墨山水里的微缩建筑小景，线条像建筑师的手稿，只点一点橙色。",
     "look": "画面介于水墨山水、建筑草图和概念艺术之间：淡墨晕出山体和云雾，上面叠着精细的建筑制图线、结构线、网格和等高线。照片里的主体被缩成山间的一个小构筑物、平台、亭子或人物，像一个微缩模型，前后景轻微虚化，中景清楚。颜色以淡墨、灰蓝和墨色为主，只在屋顶、人物或小路上点一点橙红。大片留白当作天空和雾气，少量字落在留白或主体边上。",
     "traits": [
