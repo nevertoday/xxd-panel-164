@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 164｜Ink-wash Architectural Miniature: turns the core of a photo into a new-Chinese digital ink-wash architectural concept landscape — Chinese landscape-painting whitespace, mist and pale ink merged with fine architect's line drawing, structural lines, grids and contour lines — staged as a small narrative diorama of mountains, platforms, pavilions, figures or objects with a light tilt-shift depth of field, painted in pale ink, grey-blue and ink black with a few touches of orange-red on a roof, figure or path, set in very large whitespace with a few quiet words. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-164 or asks for ink-wash architecture, Chinese landscape concept art or architectural sketch diorama from a photo.",
+  "skill_description": "XXD Panel 164｜Ink-Wash Floating Peaks · Drafting Lines · Garden Handscroll: turns the core of a photo into a new-Chinese digital ink-wash architectural concept landscape — Chinese landscape-painting whitespace, mist and pale ink merged with fine architect's line drawing, structural lines, grids and contour lines — staged as a small narrative diorama of mountains, platforms, pavilions, figures or objects with a light tilt-shift depth of field, painted in pale ink, grey-blue and ink black with a few touches of orange-red on a roof, figure or path, set in very large whitespace with a few quiet words. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-164 or asks for ink-wash architecture, Chinese landscape concept art or architectural sketch diorama from a photo. Formerly Ink-wash Architectural Miniature.",
   "short_description": "淡墨浮山·建筑制图线描·造园手卷：把照片化成一幅融了建筑线稿的淡墨山水微缩景，只点一点橙色",
   "zh-CN": {
     "name": "淡墨浮山·建筑制图线描·造园手卷",
@@ -41,7 +41,24 @@
     ]
   },
   "en": {
-    "name": "Ink-wash Architectural Miniature",
+    "name": "Ink-Wash Floating Peaks · Drafting Lines · Garden Handscroll",
+    "old_name": "Ink-wash Architectural Miniature",
+    "open": "A cool wash of ink feathers across the paper. Fine lines drawn with a ruler form a grid, and a casual snapshot shrinks into a miniature landscape display.",
+    "points": [
+      {
+        "title": "Borrowing sunset for the ink wash",
+        "text": "The lake swan image has a line of English text printed on the left: “GOLDEN STILLNESS, BOUNDLESS HORIZON.” The original's orange-red shimmer across the water colours the round sun and pavilion roof. A touch of warm orange keeps the dusk alive in the pale ink, while the pavilion on the right seems to meet the black swan.",
+        "sample": "sample-10.png"
+      },
+      {
+        "title": "Drafting lines map the slope",
+        "text": "In the silver sports car image, straight, fine drafting lines run beneath the wheels. Below the platform, curved contour lines angle down into the mist. Your eye pauses first on the silver-grey body, then follows the contours to the small pavilion at the foot of the hill.",
+        "sample": "sample-05.png"
+      }
+    ],
+    "trick": "Shrink the subject to a small off-centre or suspended shape, and give the space around it to mist and blank paper. Structural lines and contour lines need room to breathe; that is what makes the scene feel like a miniature landscape.",
+    "trick_prompt": "Chinese ink-wash landscape with architectural linework; a small subject, off-centre or floating, surrounded by mist and blank space; structural lines and contour lines; pale grey-blue ink, with touches of warm orange.",
+    "when": "Street or landscape photos with a clear subject and a cluttered background: a car by the roadside, waterbirds on a lake, or a convenience shop below a snowy mountain.",
     "tagline": "Turns your photo into a tiny architectural scene in a pale ink landscape, drawn like an architect's sketch with one touch of orange.",
     "look": "The result sits between Chinese ink landscape, architectural sketch and concept art: pale ink washes form mountains and mist, overlaid with fine drafting lines, structural lines, grids and contour lines. The subject of the photo shrinks into a small structure, platform, pavilion or figure set into the landscape, like a scale model, with foreground and background slightly blurred and the middle sharp. The palette is pale ink, grey-blue and ink black, with only a touch of orange-red on a roof, a figure or a path. Wide white space reads as sky and mist, and a few words sit in it or beside the subject.",
     "traits": [
@@ -63,15 +80,32 @@
     ]
   },
   "ja": {
-    "name": "水墨と建築線描の小景",
-    "tagline": "写真を、淡墨の山水に建築家のスケッチのような線を重ねた小さな景色にし、橙をひとさしだけ入れます。",
+    "name": "淡墨に浮かぶ山・建築製図の線描・庭園絵巻",
+    "old_name": "水墨と建築線描の小景",
+    "open": "淡い墨が紙にそっとにじみ、細い線が定規に沿って格子を引いていきます。何気なく撮った風景が、小さな山水の台に収まります。",
+    "points": [
+      {
+        "title": "夕日の色を淡墨に借りる",
+        "text": "湖面の白鳥の図では、左側に「GOLDEN STILLNESS, BOUNDLESS HORIZON.」とあります。湖いっぱいに広がる橙色の夕映えを、丸い太陽と亭の屋根に移しました。淡墨にこの暖かな橙を少し添えると、夕暮れの気配が残り、右側の山亭が黒い白鳥を受け止めます。",
+        "sample": "sample-10.png"
+      },
+      {
+        "title": "製図線で斜面の高低差を描く",
+        "text": "銀色のスポーツカーの図では、まっすぐな製図の細線が車輪の下を横切り、台の下には曲がりくねった等高線が斜めに広がり、霧の中へ続いています。視線はいったん銀灰色の車体に止まり、等高線をたどって山裾の小さな亭へ流れていきます。",
+        "sample": "sample-05.png"
+      }
+    ],
+    "trick": "主役を小さくし、中心から少しずらすか、宙に浮かせるように置き、まわりを雲や余白にゆだねます。構造線や等高線をのびのび引けるので、画面が小さな景観模型のように見えてきます。",
+    "trick_prompt": "淡墨の山水と建築線描を組み合わせる。主役を小さくし、中心から少しずらすか、宙に浮かせるように配置して、まわりに雲と余白を残す。構造線と等高線を交え、灰青色の淡墨を基調に、暖かな橙を部分的に添える。",
+    "when": "背景が雑然としていても主役がはっきりした街角のスナップや風景写真に。道端の車、湖面の水鳥、雪山のふもとのコンビニなどに向いています。",
+    "tagline": "写真を淡墨の山水に浮かぶ小さな建築風景に仕立て、建築家のスケッチのような線描に橙をひとさじ添えます。",
     "look": "水墨山水、建築スケッチ、コンセプトアートのあいだのような絵です。淡い墨のにじみで山と雲霧をつくり、その上に繊細な製図線、構造線、グリッド、等高線を重ねます。写真の主役は山あいの小さな構築物、台、亭、人物に縮められ、模型のように見え、手前と奥は少しぼけて中景がはっきりします。色は淡墨、灰青、墨色が中心で、屋根や人物、小道にだけ朱橙をひとさしします。広い余白は空や霧となり、言葉は余白か主役のそばに少しだけ入ります。",
     "traits": [
-      "新中華風の水墨",
-      "建築の線描",
-      "物語のある小景",
-      "ティルトシフトの被写界深度",
-      "橙の差し色"
+      "現代中国風の水墨",
+      "建築線描",
+      "物語のあるミニチュア風景",
+      "ティルトシフトの浅い被写界深度",
+      "橙色の差し色"
     ],
     "good": [
       "建物や構築物のある写真：古い町並み、寺、橋、亭、ビル",
@@ -85,15 +119,32 @@
     ]
   },
   "ko": {
-    "name": "수묵 건축 선묘 미니어처",
-    "tagline": "사진을 옅은 수묵 산수 속 작은 건축 풍경으로 바꾸고, 건축가의 스케치 같은 선에 주황 한 점을 찍습니다.",
+    "name": "담묵으로 떠오른 산 · 건축 제도 선화 · 정원 두루마리 그림",
+    "old_name": "수묵 건축 선묘 미니어처",
+    "open": "담묵이 종이에 은은하게 번지고, 가는 선이 자를 따라 격자를 그려요. 무심코 찍은 풍경도 작은 산수 무대 안으로 들어가요.",
+    "points": [
+      {
+        "title": "석양빛을 담묵에 빌려 오기",
+        "text": "호수 위 백조 그림에는 왼쪽에 'GOLDEN STILLNESS, BOUNDLESS HORIZON.'이라는 문구가 있어요. 원본 사진을 가득 채운 주황빛이 도는 붉은 물결을 빌려 둥근 해와 정자 지붕에 얹었어요. 담묵 사이에 따뜻한 주황을 조금 찍으니 저녁빛이 남고, 오른쪽 산속 정자도 검은 백조를 받아 안아요.",
+        "sample": "sample-10.png"
+      },
+      {
+        "title": "제도선으로 산비탈의 높낮이 잡기",
+        "text": "은색 스포츠카 그림은 곧은 제도선이 바퀴 아래를 가로질러요. 아래쪽의 굽은 등고선은 안개 속으로 비스듬히 펼쳐져요. 시선이 먼저 은회색 차체에 머문 뒤, 등고선을 따라 산기슭의 작은 정자로 미끄러져 가요.",
+        "sample": "sample-05.png"
+      }
+    ],
+    "trick": "화면의 중심 소재를 작게 줄여 한쪽으로 치우치게 놓거나 살짝 띄우고, 주변은 안개와 여백에 맡겨요. 구조선과 등고선이 펼쳐질 자리가 생겨야 화면이 작은 정원 조경처럼 보여요.",
+    "trick_prompt": "담묵 산수와 건축 제도 선화, 주체는 작게 줄여 한쪽으로 치우치거나 살짝 띄우고 주변은 안개와 여백으로 남김; 구조선과 등고선을 더하고 회청색 담묵을 주조로, 따뜻한 주황을 부분적으로 강조.",
+    "when": "배경은 복잡해도 주체가 또렷한 거리 사진이나 풍경 사진에 잘 맞아요. 길가의 차, 호수의 물새, 설산 아래 편의점 같은 장면을 써 보세요.",
+    "tagline": "사진을 옅은 먹빛 산수 속 미니어처 건축 풍경으로 바꾸고, 건축가의 스케치 같은 선을 살려 주황을 한 점만 얹어요.",
     "look": "수묵 산수, 건축 스케치, 콘셉트 아트 사이에 있는 그림입니다. 옅은 먹 번짐으로 산과 구름 안개를 만들고, 그 위에 섬세한 제도선, 구조선, 격자, 등고선을 겹칩니다. 사진 속 주인공은 산속의 작은 구조물, 단, 정자, 인물로 줄어들어 축소 모형처럼 보이고, 앞뒤는 살짝 흐리고 중경은 또렷합니다. 색은 옅은 먹, 회청색, 먹색이 중심이고 지붕이나 인물, 길에만 주홍빛을 조금 찍습니다. 넓은 여백은 하늘과 안개가 되고, 글은 여백이나 주인공 곁에 조금만 들어갑니다.",
     "traits": [
-      "신중식 수묵",
-      "건축 선묘",
-      "이야기가 있는 미니어처",
-      "틸트시프트 심도",
-      "주황 포인트"
+      "현대 중국풍 수묵",
+      "건축 선화",
+      "미니어처 이야기 풍경",
+      "틸트 시프트 얕은 심도",
+      "주황색 포인트"
     ],
     "good": [
       "건물이나 구조물이 있는 사진: 옛 마을, 사찰, 다리, 정자, 빌딩",
@@ -107,14 +158,31 @@
     ]
   },
   "ar": {
-    "name": "مشهد مصغر بالحبر والخطوط المعمارية",
-    "tagline": "يحوّل صورتك إلى مشهد معماري صغير في منظر طبيعي بالحبر الباهت، مرسوم كاسكتش مهندس مع لمسة برتقالية واحدة.",
+    "name": "جبال عائمة بحبر خفيف · رسم تخطيطي معماري · لفافة لتصميم الحدائق",
+    "old_name": "مشهد مصغر بالحبر والخطوط المعمارية",
+    "open": "ينساب الحبر الرمادي البارد بخفة على الورق، وتمتد الخطوط الرفيعة بمحاذاة المسطرة لترسم شبكة. ثم ينكمش مشهد عابر إلى منصة صغيرة وسط منظر جبلي ومائي.",
+    "points": [
+      {
+        "title": "وهج الغروب يلوّن الحبر الخفيف",
+        "text": "في مشهد البجعة على البحيرة، تظهر إلى اليسار عبارة بالإنجليزية: «GOLDEN STILLNESS, BOUNDLESS HORIZON.» ومعناها: سكينة ذهبية وأفق بلا حدود. واستُعيرت تموجات الضوء البرتقالية الحمراء التي تملأ البحيرة في الصورة الأصلية لتلوين قرص الشمس وسقف الجوسق. لمسة البرتقالي الدافئ وسط الحبر الخفيف تُبقي أثر الغروب، ويستقبل الجوسق الجبلي إلى اليمين البجعة السوداء.",
+        "sample": "sample-10.png"
+      },
+      {
+        "title": "خطوط المخطط تكشف انحدار السفح",
+        "text": "في مشهد السيارة الرياضية الفضية، تعبر خطوط المخطط المستقيمة والرفيعة أسفل العجلات، بينما تمتد خطوط الكنتور المنحنية أسفل المنصة مائلةً نحو الضباب. تستقر العين أولاً على هيكل السيارة الفضي الرمادي، ثم تنزلق مع خطوط الكنتور إلى الجوسق الصغير عند سفح الجبل.",
+        "sample": "sample-05.png"
+      }
+    ],
+    "trick": "يبدأ الأسلوب بتصغير العنصر الرئيسي وإزاحته عن المركز أو تعليقه، مع ترك ما حوله للسحب والفراغ. هكذا تجد خطوط البنية وخطوط الكنتور مساحة تتنفس فيها، فيبدو المشهد كأنه مجسّم مصغّر.",
+    "trick_prompt": "منظر جبلي ومائي بحبر خفيف مع رسم معماري بخطوط المخططات، عنصر رئيسي صغير مزاح عن المركز أو كأنه معلّق، سحب وفراغ حوله؛ خطوط بنية وخطوط كنتور متداخلة، حبر رمادي مزرق خفيف في الغالب، ولمسات برتقالية دافئة في مواضع قليلة.",
+    "when": "صور الشارع أو المناظر الطبيعية التي تكون خلفيتها مزدحمة لكن عنصرها الرئيسي واضح: سيارة على جانب الطريق، أو طائر مائي على سطح بحيرة، أو متجر صغير عند سفح جبل ثلجي.",
+    "tagline": "يحوّل الصورة إلى مشهد معماري مصغّر وسط منظر جبلي بحبر خفيف، بخطوط تشبه مخططاً معمارياً ولمسة برتقالية واحدة.",
     "look": "تقع النتيجة بين لوحة المناظر الطبيعية الصينية بالحبر والاسكتش المعماري والفن المفاهيمي: غسلات حبر باهتة تشكّل الجبال والضباب، تعلوها خطوط رسم هندسي دقيقة وخطوط إنشائية وشبكات وخطوط كنتور. ينكمش عنصر الصورة إلى منشأة صغيرة أو منصة أو جوسق أو شخص داخل المشهد، كأنه مجسّم مصغّر، مع ضبابية خفيفة في المقدمة والخلفية ووضوح في الوسط. الألوان حبر باهت ورمادي مزرق وأسود الحبر، مع لمسة برتقالية حمراء فقط على سقف أو شخص أو ممر. تصير المساحة البيضاء الواسعة سماءً وضباباً، وتقع فيها أو بجانب العنصر كلمات قليلة.",
     "traits": [
-      "حبر صيني معاصر",
-      "خطوط معمارية",
-      "مشهد مصغر سردي",
-      "عمق ميدان مائل",
+      "حبر بطابع صيني معاصر",
+      "رسم خطي معماري",
+      "مشهد مصغّر سردي",
+      "عمق ميدان ضحل بتأثير الإمالة والإزاحة",
       "لمسة برتقالية"
     ],
     "good": [

@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 164｜Ink-wash Architectural Miniature
+# XXD Panel 164｜Ink-Wash Floating Peaks · Drafting Lines · Garden Handscroll
 
 **Turns your photo into a tiny architectural scene in a pale ink landscape, drawn like an architect's sketch with one touch of orange.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+A cool wash of ink feathers across the paper. Fine lines drawn with a ruler form a grid, and a casual snapshot shrinks into a miniature landscape display.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-10.png" alt="Borrowing sunset for the ink wash"><br><strong>Borrowing sunset for the ink wash</strong><br>The lake swan image has a line of English text printed on the left: “GOLDEN STILLNESS, BOUNDLESS HORIZON.” The original's orange-red shimmer across the water colours the round sun and pavilion roof. A touch of warm orange keeps the dusk alive in the pale ink, while the pavilion on the right seems to meet the black swan.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-05.png" alt="Drafting lines map the slope"><br><strong>Drafting lines map the slope</strong><br>In the silver sports car image, straight, fine drafting lines run beneath the wheels. Below the platform, curved contour lines angle down into the mist. Your eye pauses first on the silver-grey body, then follows the contours to the small pavilion at the foot of the hill.</td>
+  </tr>
+</table>
+
+**Steal this trick:** Shrink the subject to a small off-centre or suspended shape, and give the space around it to mist and blank paper. Structural lines and contour lines need room to breathe; that is what makes the scene feel like a miniature landscape.
+
+Copy this line:
+
+> Chinese ink-wash landscape with architectural linework; a small subject, off-centre or floating, surrounded by mist and blank space; structural lines and contour lines; pale grey-blue ink, with touches of warm orange.
+
+**When to use it:** Street or landscape photos with a clear subject and a cluttered background: a car by the roadside, waterbirds on a lake, or a convenience shop below a snowy mountain.
+
+**Formerly:** Ink-wash Architectural Miniature<br>**Keywords:** New-Chinese ink wash · Architectural line work · Narrative miniature · Tilt-shift depth · Orange accent
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 164 prompt.
 
-- **What it looks like:** The result sits between Chinese ink landscape, architectural sketch and concept art: pale ink washes form mountains and mist, overlaid with fine drafting lines, structural lines, grids and contour lines. The subject of the photo shrinks into a small structure, platform, pavilion or figure set into the landscape, like a scale model, with foreground and background slightly blurred and the middle sharp. The palette is pale ink, grey-blue and ink black, with only a touch of orange-red on a roof, a figure or a path. Wide white space reads as sky and mist, and a few words sit in it or beside the subject.
-- **Keywords:** New-Chinese ink wash · Architectural line work · Narrative miniature · Tilt-shift depth · Orange accent
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 

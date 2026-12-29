@@ -1,4 +1,4 @@
 interface:
   display_name: "XXD Panel 164"
   short_description: "淡墨浮山·建筑制图线描·造园手卷：把照片化成一幅融了建筑线稿的淡墨山水微缩景，只点一点橙色"
-  default_prompt: "Use $xxd-panel-164 to turn my photo into Ink-wash Architectural Miniature artwork."
+  default_prompt: "Use $xxd-panel-164 to turn my photo into Ink-Wash Floating Peaks artwork."
